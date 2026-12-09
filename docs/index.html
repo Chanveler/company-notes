@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>기업분석</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"><style>
+:root{--bg:#f8f9fb;--card:#fff;--ink:#212529;--sub:#495057;--mut:#868e96;--line:#e9ecef;--acc:#3b6fd4;--neg:#d6336c;--pos:#2b8a3e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{display:flex;min-height:100vh}
+nav.side{width:220px;flex:none;background:#fff;border-right:1px solid var(--line);padding:22px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+nav.side .brand{font-weight:800;font-size:17px;margin-bottom:4px}nav.side .brand a{color:var(--ink)}
+nav.side .hint{font-size:12px;color:var(--mut);margin-bottom:18px}
+nav.side a.co{display:block;padding:8px 10px;border-radius:8px;color:var(--sub);font-size:15px}
+nav.side a.co.on,nav.side a.co:hover{background:#eef3ff;color:var(--acc);text-decoration:none}
+nav.side .tag{font-size:11px;color:var(--mut);margin-left:4px}
+main{flex:1;min-width:0;max-width:980px;padding:28px 34px 80px}
+.crumb{font-size:13px;color:var(--mut)}
+h1{font-size:27px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.3px}
+.subt{color:var(--sub);font-size:15px;margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 8px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .l{font-size:12.5px;color:var(--mut)}.kpi .v{font-size:23px;font-weight:800;letter-spacing:-.4px}.kpi .s{font-size:12.5px;color:var(--sub)}
+.up{color:var(--pos)}.dn{color:var(--neg)}
+.tabs{display:flex;gap:2px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:22px 0 0;position:sticky;top:0;background:var(--bg);z-index:5;padding-top:6px}
+.tabs button{border:0;background:none;padding:10px 13px;font:inherit;font-size:14.5px;color:var(--mut);cursor:pointer;border-bottom:2.5px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--ink);font-weight:700;border-color:var(--acc)}
+section.tab{display:none;padding-top:8px}section.tab.on{display:block}
+h2{font-size:20px;margin:30px 0 6px;letter-spacing:-.2px}h2 .n{color:var(--acc);margin-right:6px}
+.lead{font-weight:600;font-size:16.5px;margin:4px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:10px 0 6px}
+.chart{width:100%;height:auto;display:block}
+.note{font-size:13px;color:var(--mut);margin:2px 0 18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:8px 0 6px}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f1f3f5;font-weight:700;font-size:13.5px;color:var(--sub)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;font-weight:600;white-space:nowrap}
+.p-ok{background:#e6fcf5;color:#087f5b}.p-run{background:#e7f5ff;color:#1864ab}.p-wait{background:#fff9db;color:#946200}.p-no{background:#fff0f6;color:#a61e4d}.p-ref{background:#f1f3f5;color:#495057}
+.src{font-size:11.5px;padding:0 6px;border-radius:4px;margin-left:4px;font-weight:600}
+.s-co{background:#fff4e6;color:#d9480f}.s-dart{background:#e7f5ff;color:#1971c2}.s-our{background:#f3f0ff;color:#6741d9}.s-house{background:#f1f3f5;color:#495057}
+.verdict{background:#fff;border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;padding:16px 20px;margin:16px 0}
+.verdict .row{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:5px 0}
+.verdict .k{color:var(--mut);font-size:14px;font-weight:600}
+.act{font-size:20px;font-weight:800}
+details{margin:8px 0}summary{cursor:pointer;color:var(--sub);font-size:14px}
+abbr{text-decoration:underline dotted;cursor:help}
+.rank td{vertical-align:middle}
+@media (max-width:760px){.wrap{display:block}nav.side{position:static;width:auto;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+ nav.side a.co{display:inline-block}main{padding:18px 14px 60px}.kpis{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}
+ .verdict .row{grid-template-columns:1fr}table{font-size:13.5px}th,td{padding:7px 8px}}
+</style></head>
+<body><div class="wrap"><nav class="side"><div class="brand"><a href="index.html">기업분석</a></div><div class="hint">회사 말 · 숫자 · 목표주가</div>
+<a class="co" href="071280.html">로체시스템즈</a><a class="co" href="089890.html">코세스</a></nav>
+<main><h1>순위판</h1><div class="subt">기준 목표가까지 남은 상승 여력 순서입니다. 하단은 틀렸을 때 잃는 폭입니다. 업사이드가 커도 하단이 깊으면 비중을 작게 둡니다.</div>
+<div class="rank"><table><thead><tr><th class="">회사</th><th class="num">현재가</th><th class="num">기준 목표가</th><th class="num">업사이드</th><th class="num">하단 / 상단</th><th class="">판단</th><th class="">다음 촉매</th></tr></thead><tbody><tr><td class=""><a href="071280.html"><b>로체시스템즈</b></a><br><span class="note">반도체·디스플레이 공장 자동화 장비</span></td><td class="num">8,810</td><td class="num"><b>15,400</b></td><td class="num"><span class="up">+75%</span></td><td class="num">-23% / +180%</td><td class="">매수 검토</td><td class="">2027-02~03 4분기 실적</td></tr><tr><td class=""><a href="089890.html"><b>코세스</b></a> <span class=tag>보유</span><br><span class="note">반도체 후공정 장비 · SOFC 생산장비</span></td><td class="num">29,800</td><td class="num"><b>41,300</b></td><td class="num"><span class="up">+39%</span></td><td class="num">-29% / +128%</td><td class="">보유 유지</td><td class="">2026-12 블룸에너지와 신규 장비 사양·가격 협의</td></tr></tbody></table></div><p class="note">목표가는 12개월 뒤 이익 × 증권사 실측 배수(금리 변화 반영). 회사가 콥데이·탐방에서 한 말을 기준 시나리오로 씁니다. 갱신: 2026-12-10</p>
+</main></div></body></html>
