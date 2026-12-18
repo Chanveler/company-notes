@@ -162,7 +162,7 @@ html[data-theme=dark] .pill.sv{background:#15263c;color:#9cc8ff}
 #revc .bg{fill:var(--panel);stroke:var(--line)}#revc .up{fill:rgba(103,65,217,.08)}
 #revc .grid{stroke:var(--line);stroke-width:1}#revc .zero{stroke:var(--ink);stroke-opacity:.55;stroke-width:1}
 #revc .diag{stroke:var(--ink);stroke-width:1.4;stroke-dasharray:6 4}
-#revc text{fill:var(--ink);font-size:12px}#revc .lab{font-weight:700;fill:#5f3dc4;font-size:13px}#revc .lab2{font-size:12px}#revc .ax{font-size:13px;font-weight:600}
+#revc text{fill:var(--ink);font-size:12px}#revc .lab,#revc .lab2{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}#revc .lab{font-weight:700;fill:#5f3dc4;font-size:13px}#revc .lab2{font-size:12px}#revc .ax{font-size:13px;font-weight:600}
 #revc .dot{fill:#2f6fbf;stroke:#fff;stroke-width:.8;cursor:pointer}#revc .dot.vo{fill:#7048e8}
 #revc .dot.one{fill:var(--panel);stroke:#2f6fbf;stroke-width:1.6}#revc .dot.vo.one{stroke:#7048e8}
 #revc .dot:hover{stroke:var(--ink);stroke-width:2}
@@ -261,7 +261,7 @@ function pass(r){var m=M(r),w=st.q.trim().toLowerCase();
  if(+st.n>0&&!((m[4]||0)>=+st.n))return false;if(st.vo&&!m[5])return false;return true}
 function setp(){T.className='est q'+st.p;seg.forEach(function(b){b.classList.toggle('on',b.dataset.p===st.p)});
  rows.forEach(function(r){[].forEach.call(r.cells,function(c){var v=c.getAttribute('data-v'+st.p);if(v!==null)c.dataset.v=v})})}
-function f(v){return v==null?'–':(v>0?'+':'')+v.toFixed(1)+'%'}
+function f(v){return v==null?'–':(Math.abs(v)<0.05?'0':(v>0?'+':'')+v.toFixed(1))+'%'}
 var NS='http://www.w3.org/2000/svg',C=$('revc'),tip=$('revtip'),box=C.parentNode;
 function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||C).appendChild(e);return e}
 function draw(vis){while(C.firstChild)C.removeChild(C.firstChild);
@@ -275,7 +275,7 @@ function draw(vis){while(C.firstChild)C.removeChild(C.firstChild);
   var lb=(t>0?'+':'')+Math.round(t)+'%';el('text',{x:sx(t),y:Y0+S+18,'text-anchor':'middle','class':'tk'}).textContent=lb;el('text',{x:X0-8,y:sy(t)+4,'text-anchor':'end','class':'tk'}).textContent=lb}
  el('line',{x1:sx(-R),y1:sy(-R),x2:sx(R),y2:sy(R),'class':'diag'});
  el('text',{x:X0+10,y:Y0+22,'class':'lab'}).textContent='이익보다 목표가가 더 오름(밸류 확장)';
- el('text',{x:X0+S-10,y:Y0+S-12,'text-anchor':'end','class':'lab2'}).textContent='목표가보다 이익이 더 오름';
+ el('text',{x:X0+S-10,y:Y0+S-30,'text-anchor':'end','class':'lab2'}).textContent='목표가보다 이익이 더 오름';
  el('text',{x:X0+S/2,y:Y0+S+42,'text-anchor':'middle','class':'ax'}).textContent='27E 영업이익 변화(같은 증권사) →';
  var ya=el('text',{x:16,y:Y0+S/2,'text-anchor':'middle','class':'ax',transform:'rotate(-90 16 '+(Y0+S/2)+')'});ya.textContent='목표가 변화(같은 증권사) →';
  P.sort(function(a,b){return (a.m[4]>1)-(b.m[4]>1)||a.m[5]-b.m[5]});
