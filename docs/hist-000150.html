@@ -1,0 +1,232 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>두산 리포트 이력 · 기업분석</title><script>(function(){try{var d=document.documentElement,t=localStorage.getItem('cn-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.setAttribute('data-theme',t);if(localStorage.getItem('cn-reader')==='1')d.classList.add('reader');}catch(e){}})();</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css"><style>
+:root{--bg:#fff;--card:#fff;--ink:#222;--sub:#555;--mut:#868e96;--line:#e3e6ea;--acc:#2f6fbf;--neg:#d6336c;--pos:#2b8a3e;
+--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;--info:#eaf2fd;--infob:#3b7dd8;--warnbg:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}body{word-break:keep-all;overflow-wrap:anywhere;margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{display:flex;min-height:100vh}
+nav.side{width:220px;flex:none;background:#fafbfc;border-right:1px solid var(--line);padding:22px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+nav.side .brand{font-weight:800;font-size:17px;margin-bottom:4px}nav.side .brand a{color:var(--ink)}
+nav.side .hint{font-size:12px;color:var(--mut);margin-bottom:18px}
+nav.side a.co{display:block;padding:8px 10px;border-radius:8px;color:var(--sub);font-size:15px}
+nav.side a.co.on,nav.side a.co:hover{background:var(--info);color:var(--acc);text-decoration:none}
+nav.side .tag{font-size:11px;color:var(--mut);margin-left:4px}
+nav.side details.sec{margin:2px 0}nav.side details.sec summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--ink);padding:7px 6px;list-style-position:inside}
+nav.side details.sec a.co{padding-left:18px}
+h2.sech{font-size:18px;margin:28px 0 8px}h2.sech .tag{font-size:12px;color:var(--mut);font-weight:500}
+main{flex:1;min-width:0;max-width:928px;padding:36px 34px 80px}
+.crumb{font-size:13px;color:var(--mut)}
+h1{font-size:28px;line-height:1.35;margin:6px 0 4px;letter-spacing:-.3px}
+.subt{color:var(--sub);font-size:15px;margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 8px}
+.kpi{background:#fbfcfd;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .l{font-size:13px;color:var(--sub)}.kpi .v{font-size:24px;font-weight:800;letter-spacing:-.4px;color:var(--blue);line-height:1.3}.kpi .s{font-size:12.5px;color:var(--sub)}
+.up{color:var(--pos)}.dn{color:var(--neg)}
+.tabs{display:flex;gap:2px;flex-wrap:wrap;border-bottom:2px solid var(--line);margin:22px 0 0;position:sticky;top:0;background:var(--bg);z-index:5;padding-top:6px}
+.tabs button{border:0;background:none;padding:10px 13px;font:inherit;font-size:14.5px;color:var(--mut);cursor:pointer;border-bottom:2.5px solid transparent;margin-bottom:-2px}
+.tabs button.on{color:var(--ink);font-weight:700;border-color:var(--acc)}
+section.tab{display:none;padding-top:8px}section.tab.on{display:block}
+h2{font-size:21px;line-height:1.4;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);letter-spacing:-.2px}
+h2 .n{display:inline-block;color:var(--blue);font-weight:800;margin-right:8px;font-variant-numeric:tabular-nums}
+section.tab>h2:first-child{margin-top:26px}
+.lead{font-weight:400;font-size:15px;margin:8px 0 10px}
+p{margin:8px 0}
+ul.pts{margin:6px 0 10px;padding-left:15px;list-style-type:"- "}ul.pts li{font-size:15px;margin:4px 0;line-height:1.75}ul.pts li::marker{color:var(--mut)}
+ul.pts.note{margin:2px 0 18px}ul.pts.note li{font-size:13px;margin:1px 0;line-height:1.6}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0 6px}
+.chart{width:100%;height:auto;display:block}
+.note{font-size:13px;color:var(--mut);margin:4px 0 18px}
+mark{background:var(--mark);padding:0 2px;border-radius:2px;color:inherit}
+strong{font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;margin:12px 0 6px}
+th,td{padding:8px 10px;border:1px solid var(--line);text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:break-word;line-height:1.6}
+tbody tr:nth-child(even) td{background:#fafbfc}
+td:last-child{min-width:4.5em}td a{overflow-wrap:anywhere}
+th{white-space:nowrap}
+td:first-child{min-width:9em}
+td .pill{white-space:nowrap}
+table.heat td{text-align:center}table.heat td:first-child{text-align:left}
+details>summary{margin:6px 0 4px}
+ol.qs li{margin:6px 0}
+th{background:#f4f6f8;font-weight:700;font-size:13.5px;color:var(--ink)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.srcc{font-size:13px;color:var(--sub);line-height:1.55}th.srcc{color:var(--sub)}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;font-weight:600;white-space:nowrap}
+.p-ok{background:#e6fcf5;color:#087f5b}.p-run{background:#e7f5ff;color:#1864ab}.p-wait{background:#fff9db;color:#946200}.p-no{background:#fff0f6;color:#a61e4d}.p-ref{background:#f1f3f5;color:#495057}
+.src{font-size:11.5px;padding:0 6px;border-radius:4px;margin-left:4px;font-weight:600;white-space:nowrap}
+.s-co,.c-co{background:#fce4ec;color:var(--pink)}.s-dart,.c-dart{background:var(--info);color:var(--blue)}.s-our,.c-our{background:var(--mint);color:#237a55}
+.s-house,.c-house{background:var(--warnbg);color:#a65f00}.s-peer{background:#f3f0ff;color:#6741d9}.c-press{background:#f1f3f5;color:#495057}
+.warn{background:var(--warnbg);border:1px solid #f3d8a8;border-radius:8px;padding:8px 12px;font-size:14px;margin:6px 0 8px}
+.cite{font-size:12px;font-weight:600;white-space:nowrap;padding:0 5px;border-radius:4px;margin-left:2px;background:#f1f3f5;color:#495057}
+.cotop{background:#fffaf3;border:1px solid #ffe8cc;border-left:4px solid #f76707;border-radius:10px;padding:10px 16px 6px;margin:14px 0 4px}
+.cotop .h{font-size:13.5px;font-weight:700;color:#d9480f}.cotop ul{margin:4px 0 6px;padding-left:18px}.cotop li{font-size:15px;margin:3px 0}
+table.qa td:first-child{min-width:9em}table.qa td:last-child{white-space:nowrap}
+.box{border-radius:10px;padding:8px 20px 12px;margin:22px 0;border:1px solid}
+.box .bh{font-size:19px;font-weight:700;margin:8px 0 4px;letter-spacing:-.2px}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint .bh{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info .bh{color:var(--infob)}
+.box>ul{padding-left:20px;margin:6px 0}.box>ul>li{margin:7px 0;line-height:1.75}
+.box li>strong:first-child,.box>ul>li>b:first-child{color:var(--pink)}
+.box ul.sub{margin:2px 0 2px;padding-left:15px;list-style-type:"- "}.box ul.sub li{margin:2px 0}.box ul.sub li::marker{color:var(--mut)}
+.box table td{background:#fff}
+h2.apx .n{color:var(--sub)}
+ul.srcs{padding-left:20px}ul.srcs li{margin:5px 0}ul.srcs code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.88em;overflow-wrap:anywhere}
+.verdict{background:#fff;border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;padding:16px 20px;margin:16px 0}
+.verdict .row{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:6px 0}
+.verdict .k{white-space:nowrap;min-width:7.5em}
+.verdict .k{color:var(--mut);font-size:14px;font-weight:600}
+.act{font-size:20px;font-weight:800}
+details{margin:8px 0}summary{cursor:pointer;color:var(--sub);font-size:14px}
+abbr{text-decoration:underline dotted;cursor:help}
+.rank td{vertical-align:middle}
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.wrap{display:block}nav.side{position:static;width:auto;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+ nav.side a.co{display:inline-block}main{padding:18px 14px 60px}.kpis{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}
+ h2{font-size:19px;margin:34px 0 10px}.box{padding:6px 14px 10px}.box>ul{padding-left:16px}
+ .verdict .row{grid-template-columns:1fr}table{font-size:13.5px;display:block;overflow-x:auto}th,td{padding:7px 8px}td:first-child{min-width:7em}}
+
+:root{--panel:#fff}
+.topbar{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:-14px 0 14px}
+.topbar .sbtn{display:flex;align-items:center;gap:8px;width:280px;max-width:100%;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--mut);font:inherit;font-size:14px;cursor:pointer;text-align:left}
+.topbar .sbtn span{flex:1}.topbar kbd,.sdlg kbd{font:600 11px/1 -apple-system,sans-serif;border:1px solid var(--line);border-radius:4px;padding:3px 5px;color:var(--mut);background:var(--bg)}
+.topbar .ib{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--sub);cursor:pointer;padding:0}
+.topbar .ib:hover,.topbar .sbtn:hover{border-color:var(--acc);color:var(--acc)}
+html.reader .topbar .ib.rd{background:var(--info);color:var(--acc);border-color:var(--acc)}
+.i-moon{display:none}html[data-theme=dark] .i-sun{display:none}html[data-theme=dark] .i-moon{display:block}
+.sdlg{position:fixed;inset:0;z-index:50;background:rgba(10,12,16,.45);display:none;align-items:flex-start;justify-content:center;padding:8vh 14px 14px}
+.sdlg.on{display:flex}
+.sdlg .sp{width:720px;max-width:100%;max-height:80vh;display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.25);overflow:hidden}
+.sdlg .sh{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--mut)}
+.sdlg input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:17px;min-width:0}
+.sdlg .sr{overflow:auto;padding:6px 0}
+.sdlg .sr a{display:block;padding:9px 16px;color:var(--ink);border-left:3px solid transparent;text-decoration:none}
+.sdlg .sr a.on,.sdlg .sr a:hover{background:var(--info);border-left-color:var(--acc)}
+.sdlg .sr .w{font-size:13px;color:var(--sub);font-weight:600}.sdlg .sr .w b{color:var(--ink)}
+.sdlg .sr .x{font-size:14px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sdlg .sr mark{background:var(--mark);color:#1a1a1a;padding:0 1px}
+.sdlg .sm{padding:14px 16px;color:var(--mut);font-size:14px}
+.kpi .s.live{color:var(--mut);font-size:12px}
+.flash{outline:3px solid var(--mark);outline-offset:3px;border-radius:4px;transition:outline-color 1.5s}
+html.reader nav.side{display:none}
+html.reader main{max-width:1180px;margin:0 auto}
+@media (max-width:760px){.topbar{position:absolute;top:12px;right:12px;margin:0;z-index:6}.topbar .sbtn{width:36px;padding:0;justify-content:center}.topbar .sbtn span,.topbar .sbtn kbd{display:none}
+ html.reader main{padding-top:58px}.sdlg{padding:10px}}
+html[data-theme=dark]{color-scheme:dark;--bg:#121417;--panel:#1b1f24;--card:#f7f8f9;--ink:#e7e9ec;--sub:#b9c0c8;--mut:#9aa3ad;--line:#353b43;--acc:#79b0ff;--blue:#86b7ff;
+ --neg:#ff7aa2;--pos:#5fd38a;--pink:#ff8fbd;--mint:#10261d;--mintb:#62d3a3;--info:#15263c;--infob:#8dbbf7;--warnbg:#33260f;--warnb:#f0a020;--mark:#f0cf4f}
+html[data-theme=dark] body{background:var(--bg)}
+html[data-theme=dark] nav.side{background:#16191d}
+html[data-theme=dark] .kpi{background:var(--panel)}
+html[data-theme=dark] table{background:#171a1e}html[data-theme=dark] tbody tr:nth-child(even) td{background:#1c2025}
+html[data-theme=dark] th{background:#252a31;color:var(--ink)}
+html[data-theme=dark] mark{color:#1a1a1a}
+html[data-theme=dark] .card,html[data-theme=dark] svg.chart{background:#f7f8f9;border-color:#3c434c;border-radius:12px}
+html[data-theme=dark] td[style*="background:#"],html[data-theme=dark] td[style*="var(--mark)"]{color:#1d2125}
+html[data-theme=dark] td[style*="background:#"] .note,html[data-theme=dark] td[style*="var(--mark)"] .note{color:#495057}
+html[data-theme=dark] .p-ok{background:#123a2e;color:#7fe0bd}html[data-theme=dark] .p-run{background:#152f4d;color:#9cc8ff}
+html[data-theme=dark] .p-wait{background:#3a3010;color:#ffd66b}html[data-theme=dark] .p-no{background:#45182b;color:#ff9fc2}html[data-theme=dark] .p-ref{background:#2b3036;color:#ced4da}
+html[data-theme=dark] .s-co,html[data-theme=dark] .c-co{background:#4a1f33;color:#ffb3cf}html[data-theme=dark] .s-dart,html[data-theme=dark] .c-dart{background:#1b3352;color:#a6cbff}
+html[data-theme=dark] .s-our,html[data-theme=dark] .c-our{background:#173d30;color:#8ee6c0}html[data-theme=dark] .s-house,html[data-theme=dark] .c-house{background:#46300f;color:#ffc47a}
+html[data-theme=dark] .s-peer{background:#2c2350;color:#c4b5ff}html[data-theme=dark] .c-press,html[data-theme=dark] .cite{background:#2b3036;color:#ced4da}
+html[data-theme=dark] .warn{border-color:#6b4f1c}
+html[data-theme=dark] .cotop{background:#2a1d10;border-color:#5a3a18;border-left-color:#f76707}html[data-theme=dark] .cotop .h{color:#ffa94d}
+html[data-theme=dark] .box.mint{border-color:#2e6150}html[data-theme=dark] .box.info{border-color:#2f4f7a}
+html[data-theme=dark] .box table td{background:#171a1e}
+html[data-theme=dark] .verdict{background:var(--panel)}
+html[data-theme=dark] ul.srcs code{background:#252a31}
+html[data-theme=dark] .sdlg{background:rgba(0,0,0,.6)}
+
+nav.side a.co.navx{font-weight:700;color:var(--ink);margin:0 0 10px;border:1px solid var(--line)}
+.estw{overflow-x:auto;margin:10px 0 6px}
+table.est{font-size:13px;margin:0}table.est th{font-size:12.5px;white-space:normal;vertical-align:bottom}
+table.est th,table.est td{padding:6px 7px}table.est td:first-child{min-width:0}table.est td:last-child{min-width:0}
+table.est td.num{white-space:nowrap}table.est .sm{font-size:11.5px;color:var(--mut)}
+table.est .yr{display:inline-block;width:2.2em;font-size:11px;color:var(--mut);text-align:left}
+table.est td.why{min-width:16em;font-size:12.5px}table.est td.stg{min-width:5.5em}table.est td.sec{white-space:nowrap}
+table.est th[data-s]{cursor:pointer}table.est th.sa:after{content:" \2191"}table.est th.sd:after{content:" \2193"}
+.pill.lo{background:var(--warnbg);color:#a65f00}.pill.mo{background:#f3f0ff;color:#6741d9}.pill.sv{background:var(--info);color:var(--acc)}
+.fbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 4px;font-size:14px}
+.fbar select,.fbar input{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.fbar .cnt{color:var(--mut)}
+h2.esth{font-size:18px;margin:28px 0 8px}
+html[data-theme=dark] .pill.lo{background:#46300f;color:#ffc47a}html[data-theme=dark] .pill.mo{background:#2c2350;color:#c4b5ff}
+html[data-theme=dark] .pill.sv{background:#15263c;color:#9cc8ff}
+main{max-width:1320px}</style></head>
+<body><div class="wrap"><nav class="side"><div class="brand"><a href="index.html">기업분석</a></div><div class="hint">회사 말 · 숫자 · 목표주가</div><a class="co navx" href="rev.html">3개월 수정 순위</a><details class="sec"><summary>IT <span class="tag">6</span></summary><a class="co" href="064400.html">LG씨엔에스</a><a class="co" href="0147B0.html">래블업</a><a class="co" href="018260.html">삼성에스디에스</a><a class="co" href="058970.html">엠로</a><a class="co" href="067920.html">이글루</a><a class="co" href="300080.html">플리토</a></details><details class="sec"><summary>금속 <span class="tag">1</span></summary><a class="co" href="006110.html">삼아알미늄</a></details><details class="sec"><summary>금융 <span class="tag">3</span></summary><a class="co" href="105560.html">KB금융</a><a class="co" href="036800.html">나이스정보통신</a><a class="co" href="462980.html">아이지넷</a></details><details class="sec"><summary>기계 <span class="tag">6</span></summary><a class="co" href="108490.html">로보티즈</a><a class="co" href="086670.html">비엠티</a><a class="co" href="347890.html">엠엑스온</a><a class="co" href="126880.html">제이엔케이글로벌</a><a class="co" href="137400.html">피엔티</a><a class="co" href="452280.html">한선엔지니어링</a></details><details class="sec"><summary>농업 <span class="tag">3</span></summary><a class="co" href="002900.html">TYM</a><a class="co" href="332290.html">누보</a><a class="co" href="353810.html">이지바이오</a></details><details class="sec"><summary>디스플레이 <span class="tag">1</span></summary><a class="co" href="170920.html">엘티씨</a></details><details class="sec"><summary>미디어 <span class="tag">1</span></summary><a class="co" href="0039P0.html">매드업</a></details><details class="sec"><summary>미용 <span class="tag">14</span></summary><a class="co" href="483650.html">달바글로벌</a><a class="co" href="0015N0.html">아로마티카</a><a class="co" href="090430.html">아모레퍼시픽</a><a class="co" href="278470.html">에이피알</a><a class="co" href="265740.html">엔에프씨</a><a class="co" href="159580.html">제로투세븐</a><a class="co" href="250030.html">진코스텍</a><a class="co" href="192820.html">코스맥스</a><a class="co" href="241710.html">코스메카코리아</a><a class="co" href="237880.html">클리오</a><a class="co" href="214450.html">파마리서치</a><a class="co" href="251970.html">펌텍코리아</a><a class="co" href="161890.html">한국콜마</a><a class="co" href="145020.html">휴젤</a></details><details class="sec"><summary>바이오 <span class="tag">5</span></summary><a class="co" href="389030.html">지니너스</a><a class="co" href="340450.html">지씨지놈</a><a class="co" href="456160.html">지투지바이오</a><a class="co" href="0082N0.html">카나프테라퓨틱스</a><a class="co" href="009420.html">한올바이오파마</a></details><details class="sec"><summary>반도체 <span class="tag">34</span></summary><a class="co" href="083450.html">GST</a><a class="co" href="095340.html">ISC</a><a class="co" href="052900.html">KX하이텍</a><a class="co" href="036540.html">SFA반도체</a><a class="co" href="000660.html">SK하이닉스</a><a class="co" href="077360.html">덕산하이메탈</a><a class="co" href="131970.html">두산테스나</a><a class="co" href="071280.html">로체시스템즈</a><a class="co" href="424980.html">마이크로투나노</a><a class="co" href="179880.html">멜콘</a><a class="co" href="059090.html">미코</a><a class="co" href="005930.html">삼성전자</a><a class="co" href="252990.html">샘씨엔에스</a><a class="co" href="490470.html">세미파이브</a><a class="co" href="357780.html">솔브레인</a><a class="co" href="117670.html">알파칩스</a><a class="co" href="101490.html">에스앤에스텍</a><a class="co" href="445090.html">에이직랜드</a><a class="co" href="092870.html">엑시콘</a><a class="co" href="033160.html">엠케이전자</a><a class="co" href="394280.html">오픈엣지테크놀로지</a><a class="co" href="396470.html">워트</a><a class="co" href="104830.html">원익머트리얼즈</a><a class="co" href="039030.html">이오테크닉스</a><a class="co" href="217190.html">제너셈</a><a class="co" href="311320.html">지오엘리먼트</a><a class="co" href="094360.html">칩스앤미디어</a><a class="co" href="272110.html">케이엔제이</a><a class="co" href="089890.html">코세스</a><a class="co" href="064760.html">티씨케이</a><a class="co" href="053610.html">프로텍</a><a class="co" href="147760.html">피엠티</a><a class="co" href="067310.html">하나마이크론</a><a class="co" href="195870.html">해성디에스</a></details><details class="sec"><summary>방산 <span class="tag">2</span></summary><a class="co" href="417030.html">니어스랩</a><a class="co" href="214430.html">아이쓰리시스템</a></details><details class="sec"><summary>배터리 <span class="tag">6</span></summary><a class="co" href="373220.html">LG에너지솔루션</a><a class="co" href="020150.html">롯데에너지머티리얼즈</a><a class="co" href="006400.html">삼성SDI</a><a class="co" href="243840.html">신흥에스이씨</a><a class="co" href="064290.html">인텍플러스</a><a class="co" href="055490.html">테이팩스</a></details><details class="sec"><summary>스마트폰 <span class="tag">4</span></summary><a class="co" href="060720.html">KH바텍</a><a class="co" href="011070.html">LG이노텍</a><a class="co" href="009150.html">삼성전기</a><a class="co" href="054210.html">이랜텍</a></details><details class="sec"><summary>에너지 <span class="tag">7</span></summary><a class="co" href="010120.html">LS ELECTRIC</a><a class="co" href="060370.html">LS마린솔루션</a><a class="co" href="062040.html">산일전기</a><a class="co" href="103590.html">일진전기</a><a class="co" href="0053F0.html">티앤이코리아</a><a class="co" href="107640.html">한중엔시에스</a><a class="co" href="298040.html">효성중공업</a></details><details class="sec"><summary>엔터 <span class="tag">4</span></summary><a class="co" href="035900.html">JYP엔터테인먼트</a><a class="co" href="419530.html">SAMG엔터</a><a class="co" href="473980.html">노머스</a><a class="co" href="352820.html">하이브</a></details><details class="sec"><summary>여행 <span class="tag">2</span></summary><a class="co" href="035250.html">강원랜드</a><a class="co" href="034230.html">파라다이스</a></details><details class="sec"><summary>운송 <span class="tag">2</span></summary><a class="co" href="003490.html">대한항공</a><a class="co" href="272450.html">진에어</a></details><details class="sec"><summary>유통 <span class="tag">7</span></summary><a class="co" href="204620.html">글로벌텍스프리</a><a class="co" href="004170.html">신세계</a><a class="co" href="257720.html">실리콘투</a><a class="co" href="122900.html">아이마켓코리아</a><a class="co" href="053280.html">예스24</a><a class="co" href="042000.html">카페24</a><a class="co" href="069960.html">현대백화점</a></details><details class="sec"><summary>음식료 <span class="tag">4</span></summary><a class="co" href="004370.html">농심</a><a class="co" href="280360.html">롯데웰푸드</a><a class="co" href="005610.html">삼립</a><a class="co" href="003230.html">삼양식품</a></details><details class="sec"><summary>의류패션 <span class="tag">3</span></summary><a class="co" href="036620.html">감성코퍼레이션</a><a class="co" href="0117P0.html">피스피스스튜디오</a><a class="co" href="020000.html">한섬</a></details><details class="sec"><summary>의약 <span class="tag">4</span></summary><a class="co" href="086450.html">동국제약</a><a class="co" href="100120.html">뷰웍스</a><a class="co" href="054950.html">제이브이엠</a><a class="co" href="340570.html">티앤엘</a></details><details class="sec"><summary>자동차 <span class="tag">5</span></summary><a class="co" href="092780.html">DYP</a><a class="co" href="085910.html">네오티스</a><a class="co" href="437730.html">삼현</a><a class="co" href="448900.html">한국피아이엠</a><a class="co" href="125490.html">한라캐스트</a></details><details class="sec"><summary>전기전자 <span class="tag">5</span></summary><a class="co" href="353200.html">대덕전자</a><a class="co" href="248070.html">솔루엠</a><a class="co" href="222800.html">심텍</a><a class="co" href="388210.html">씨엠티엑스</a><a class="co" href="489790.html">한화비전</a></details><details class="sec"><summary>조선 <span class="tag">2</span></summary><a class="co" href="443060.html">HD현대마린솔루션</a><a class="co" href="082740.html">한화엔진</a></details><details class="sec"><summary>지주사 <span class="tag">1</span></summary><a class="co" href="030530.html">원익홀딩스</a></details><details class="sec"><summary>통신 <span class="tag">3</span></summary><a class="co" href="218410.html">RFHIC</a><a class="co" href="189300.html">인텔리안테크</a><a class="co" href="170790.html">파이오링크</a></details><details class="sec"><summary>화학 <span class="tag">3</span></summary><a class="co" href="456040.html">OCI</a><a class="co" href="011790.html">SKC</a><a class="co" href="014680.html">한솔케미칼</a></details><details class="sec"><summary>환경 <span class="tag">1</span></summary><a class="co" href="187790.html">나노</a></details></nav>
+<main><div class="topbar"><button class="sbtn" type="button" title="검색 (/ 또는 Ctrl+K)"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>회사·종목코드·본문 검색</span><kbd>/</kbd></button><button class="ib th" type="button" title="밝게/어둡게" aria-label="밝게/어둡게 전환"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button><button class="ib rd" type="button" title="읽기 모드" aria-label="읽기 모드"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 5.5c3-1.3 6-1.3 9 .8 3-2.1 6-2.1 9-.8v13c-3-1.3-6-1.3-9 .8-3-2.1-6-2.1-9-.8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M12 6.3v13" stroke="currentColor" stroke-width="1.9"/></svg></button></div><div class="sdlg" role="dialog" aria-label="검색"><div class="sp"><div class="sh"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input type="search" placeholder="회사 이름 · 종목코드 · 본문 단어" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></div><div class="sr"></div></div></div><div class="crumb">000150 · 지주사 · <a href="rev.html">3개월 수정 순위</a></div><h1>두산</h1><div class="subt">증권사 리포트 이력 · 기업분석 미작성 회사</div><p class="lead">리포트 6건 · 증권사 6곳 · 11-09~11-10 · 27E 영업이익 같은 증권사 직전→최신 중간값 – (비교할 리포트 없음) · PER 27E 10.6배 (현재가 ÷ 증권사별 최신 27E EPS 평균, 3곳)</p><h2 class="esth">증권사별 최신 리포트</h2><div class="estw"><table class="est"><thead><tr><th>증권사</th><th class="num">최신</th><th>의견</th><th class="num">목표가(원)</th><th class="num">27E 영업이익</th><th class="num">27E EPS(원)</th><th>같은 증권사 직전 대비</th><th class="num">건수</th></tr></thead><tbody><tr><td>DB증권<br><span class="sm">조현지</span></td><td class="num">11-10</td><td>매수</td><td class="num">1,000,000</td><td class="num">2.6조</td><td class="num">79,119</td><td><span class="sm">첫 리포트</span></td><td class="num">1</td></tr><tr><td>DS투자증권<br><span class="sm">김수현</span></td><td class="num">11-10</td><td>매수</td><td class="num">2,750,000</td><td class="num">–</td><td class="num">–</td><td><span class=sm>27E 없음</span></td><td class="num">1</td></tr><tr><td>교보증권<br><span class="sm">박희철</span></td><td class="num">11-10</td><td>매수</td><td class="num">1,200,000</td><td class="num">2.4조</td><td class="num">46,454</td><td><span class="sm">첫 리포트</span></td><td class="num">1</td></tr><tr><td>대신증권<br><span class="sm">이경연, 이채리</span></td><td class="num">11-10</td><td>매수</td><td class="num">1,030,000</td><td class="num">2.4조</td><td class="num">–</td><td><span class="sm">첫 리포트</span></td><td class="num">1</td></tr><tr><td>메리츠증권<br><span class="sm">양승수</span></td><td class="num">11-10</td><td>–</td><td class="num">–</td><td class="num">2.2조</td><td class="num">–</td><td><span class="sm">첫 리포트</span></td><td class="num">1</td></tr><tr><td>하나증권<br><span class="sm">김민경</span></td><td class="num">11-09</td><td>매수</td><td class="num">1,270,000</td><td class="num">2.9조</td><td class="num">54,045</td><td><span class="sm">첫 리포트</span></td><td class="num">1</td></tr><tr><td><b>평균</b></td><td></td><td></td><td class="num"><b>1,450,000</b></td><td class="num"><b>2.5조</b></td><td></td><td></td><td></td></tr></tbody></table></div><p class="note">27E 영업이익·EPS·직전 대비는 신뢰도 낮음·단위 의심을 뺀 최신 리포트 기준. 평균 = 증권사별 최신 값의 단순 평균.</p><h2 class="esth">리포트 이력</h2><div class="estw"><table class="est"><thead><tr><th class="num">날짜</th><th>증권사</th><th>의견</th><th class="num">목표가(원)</th><th class="num">매출<br>26E·27E·28E</th><th class="num">영업이익<br>26E·27E·28E</th><th class="num">순이익<br>26E·27E·28E</th><th class="num">EPS(원)<br>26E·27E·28E</th><th>같은 증권사 직전 대비</th><th>출처</th><th>신뢰도</th></tr></thead><tbody><tr><td class="num">26-11-10</td><td>메리츠증권<br><span class="sm">양승수</span></td><td title="여전히 듬직하다">–</td><td class="num">–</td><td class="num"><span class="yr">26E</span>22.1조<br><span class="yr">27E</span>24.0조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>1.8조<br><span class="yr">27E</span>2.2조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td><span class="sm">첫 리포트</span></td><td>PDF</td><td>높음</td></tr><tr><td class="num">26-11-10</td><td>대신증권<br><span class="sm">이경연, 이채리</span></td><td title="전자BG, 물량에서 판가·믹스로">매수</td><td class="num">1,030,000</td><td class="num"><span class="yr">26E</span>22.2조<br><span class="yr">27E</span>25.8조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>1.8조<br><span class="yr">27E</span>2.4조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td><span class="sm">첫 리포트</span></td><td>PDF</td><td>높음</td></tr><tr><td class="num">26-11-10</td><td>교보증권<br><span class="sm">박희철</span></td><td title="우선순위에 대한 고민">매수</td><td class="num">1,200,000</td><td class="num"><span class="yr">26E</span>21.9조<br><span class="yr">27E</span>24.3조<br><span class="yr">28E</span>27.4조</td><td class="num"><span class="yr">26E</span>1.8조<br><span class="yr">27E</span>2.4조<br><span class="yr">28E</span>3.1조</td><td class="num"><span class="yr">26E</span>6,080<br><span class="yr">27E</span>6,760<br><span class="yr">28E</span>9,420</td><td class="num"><span class="yr">26E</span>41,592<br><span class="yr">27E</span>46,454<br><span class="yr">28E</span>65,153</td><td><span class="sm">첫 리포트</span></td><td>PDF</td><td>보통</td></tr><tr><td class="num">26-11-10</td><td>DS투자증권<br><span class="sm">김수현</span></td><td title="내용도 규모도 최고인 실적, 변심한 건 시장뿐">매수</td><td class="num">2,750,000</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>–<br><span class="yr">27E</span>–<br><span class="yr">28E</span>–</td><td><span class="sm">첫 리포트</span></td><td>PDF</td><td><span class="sm">숫자 없음</span></td></tr><tr><td class="num">26-11-10</td><td>DB증권<br><span class="sm">조현지</span></td><td title="쇼티지는 계속된다">매수</td><td class="num">1,000,000</td><td class="num"><span class="yr">26E</span>22.2조<br><span class="yr">27E</span>26.2조<br><span class="yr">28E</span>30.1조</td><td class="num"><span class="yr">26E</span>1.8조<br><span class="yr">27E</span>2.6조<br><span class="yr">28E</span>3.1조</td><td class="num"><span class="yr">26E</span>8,270<br><span class="yr">27E</span>1.3조<br><span class="yr">28E</span>1.6조</td><td class="num"><span class="yr">26E</span>50,544<br><span class="yr">27E</span>79,119<br><span class="yr">28E</span>98,335</td><td><span class="sm">첫 리포트</span></td><td>PDF</td><td>높음</td></tr><tr><td class="num">26-11-09</td><td>하나증권<br><span class="sm">김민경</span></td><td title="커지는 우려에도 견조한 업황">매수</td><td class="num">1,270,000</td><td class="num"><span class="yr">26E</span>22.1조<br><span class="yr">27E</span>26.4조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>1.8조<br><span class="yr">27E</span>2.9조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>5,705<br><span class="yr">27E</span>1.0조<br><span class="yr">28E</span>–</td><td class="num"><span class="yr">26E</span>27,902<br><span class="yr">27E</span>54,045<br><span class="yr">28E</span>–</td><td><span class="sm">첫 리포트</span></td><td>PDF</td><td>높음</td></tr></tbody></table></div><p class="note">단위: 매출·영업이익·순이익 억원(1만억 이상은 조), EPS·목표가 원. 숫자는 각 리포트 표에 적힌 그대로. 출처 PDF = 리포트 PDF의 실적·추정 표, 요약 = PDF를 못 구해 리포트 요약 본문 숫자. 신뢰도 낮음 = 단위 혼동·행 밀림 의심(값은 그대로 두고 수정률·PER 계산에서 제외). 배수만 상향 = 목표가는 1% 넘게 올랐는데 27E 영업이익·EPS 변화 1% 미만. 장부 기간 11-02~12-18, 매일 저녁 갱신.</p></main></div><script>
+(function(){
+var D=document.documentElement;
+function $(s,r){return (r||document).querySelector(s)}
+// 밝게/어둡게 · 읽기 모드
+var th=$('.topbar .th'),rd=$('.topbar .rd');
+if(th)th.onclick=function(){var t=D.getAttribute('data-theme')==='dark'?'light':'dark';D.setAttribute('data-theme',t);try{localStorage.setItem('cn-theme',t)}catch(e){}};
+if(rd)rd.onclick=function(){var on=D.classList.toggle('reader');try{localStorage.setItem('cn-reader',on?'1':'0')}catch(e){}};
+// 검색
+var dlg=$('.sdlg'),inp=dlg&&$('input',dlg),box=dlg&&$('.sr',dlg),IDX=null,LO=null,sel=0,timer=null;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function load(){if(IDX)return Promise.resolve(IDX);return fetch('search.json').then(function(r){return r.json()}).then(function(j){IDX=j;LO=j.d.map(function(r){return r[2].toLowerCase()});return j})}
+function open(){if(!dlg)return;dlg.classList.add('on');inp.value='';box.innerHTML='<div class="sm">회사 이름·종목코드·본문 단어(부분 일치). 여러 단어는 모두 포함</div>';setTimeout(function(){inp.focus()},10);load().catch(function(){box.innerHTML='<div class="sm">검색 색인을 불러오지 못함(파일로 열었으면 웹 주소로 열 것)</div>'})}
+function close(){if(dlg)dlg.classList.remove('on')}
+function hl(t,terms){var o=esc(t);terms.forEach(function(w){if(!w)return;var re=new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi');o=o.replace(re,function(m){return '<mark>'+m+'</mark>'})});return o}
+function ctx(t,lo,terms){var p=-1;for(var i=0;i<terms.length&&p<0;i++)p=lo.indexOf(terms[i]);if(p<0)return t.slice(0,90);var a=Math.max(0,p-34),b=Math.min(t.length,p+terms[0].length+60);return (a>0?'…':'')+t.slice(a,b)+(b<t.length?'…':'')}
+function run(){if(!IDX){load().then(run);return}
+ var q=inp.value.trim().toLowerCase();if(!q){box.innerHTML='';return}
+ var terms=q.split(/\s+/).filter(Boolean),C=IDX.c,T=IDX.t,out=[],per={},hitCo={};
+ C.forEach(function(c,i){var k=(c[1]+' '+c[0]+' '+c[2]).toLowerCase();if(terms.every(function(w){return k.indexOf(w)>=0}))hitCo[i]=1});
+ Object.keys(hitCo).forEach(function(i){var c=C[i];out.push({h:c[0]+'.html#sum',w:'<b>'+esc(c[1])+'</b> · '+esc(c[0])+' · '+esc(c[2]),x:esc(c[3]||''),s:1e6})});
+ for(var j=0;j<IDX.d.length&&out.length<400;j++){var r=IDX.d[j],lo=LO[j],c=C[r[0]],nm=(c[1]+' '+c[0]).toLowerCase(),ok=true,sc=0,txt=[];
+  for(var k=0;k<terms.length;k++){var w=terms[k],p=lo.indexOf(w);if(p>=0){sc+=2;txt.push(w)}else if(nm.indexOf(w)>=0){sc+=1}else{ok=false;break}}
+  if(!ok||!txt.length)continue;per[r[0]]=(per[r[0]]||0)+1;
+  out.push({h:c[0]+'.html#'+IDX.k[r[1]],w:'<b>'+esc(c[1])+'</b> · '+esc(T[r[1]]),x:hl(ctx(r[2],lo,txt),txt),s:sc,q:r[2].slice(0,40),ci:r[0],n:per[r[0]]})}
+ var nco=Object.keys(per).length,cap=nco<=2?30:nco<=5?10:4;   // 맞는 회사가 적으면 회사마다 더 많이
+ out=out.filter(function(o){return o.ci===undefined||o.n<=cap});
+ out.sort(function(a,b){return b.s-a.s});out=out.slice(0,80);sel=0;
+ box.innerHTML=out.length?out.map(function(o,i){return '<a href="'+o.h+'" data-q="'+esc(o.q||'')+'" class="'+(i?'':'on')+'"><div class="w">'+o.w+'</div><div class="x">'+o.x+'</div></a>'}).join(''):'<div class="sm">결과 없음</div>';
+ Array.prototype.forEach.call(box.querySelectorAll('a'),function(a){a.onclick=function(){try{sessionStorage.setItem('cn-jump',a.dataset.q||'')}catch(e){};close()}})}
+if(dlg){$('.topbar .sbtn').onclick=open;dlg.onclick=function(e){if(e.target===dlg)close()};
+ inp.oninput=function(){clearTimeout(timer);timer=setTimeout(run,120)};
+ inp.onkeydown=function(e){var as=box.querySelectorAll('a');if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!as.length)return;as[sel].classList.remove('on');sel=(sel+(e.key==='ArrowDown'?1:as.length-1))%as.length;as[sel].classList.add('on');as[sel].scrollIntoView({block:'nearest'})}
+  else if(e.key==='Enter'&&as.length){as[sel].click();location.href=as[sel].href}};
+ document.addEventListener('keydown',function(e){var tg=(e.target.tagName||'').toLowerCase(),typing=tg==='input'||tg==='textarea'||e.target.isContentEditable;
+  if((e.key==='k'||e.key==='K')&&(e.ctrlKey||e.metaKey)){e.preventDefault();dlg.classList.contains('on')?close():open()}
+  else if(e.key==='/'&&!typing){e.preventDefault();open()}else if(e.key==='Escape')close()});}
+// 검색 결과에서 왔으면 그 문단으로 스크롤
+function jump(){var q;try{q=sessionStorage.getItem('cn-jump');sessionStorage.removeItem('cn-jump')}catch(e){}if(!q)return;var sec=$('section.tab.on');if(!sec)return;
+ var key=q.replace(/\s+/g,' ').slice(0,24),els=sec.querySelectorAll('p,li,tr,h2,summary,div.warn');
+ for(var i=0;i<els.length;i++){if(els[i].textContent.replace(/\s+/g,' ').indexOf(key)>=0){var el=els[i],d=el.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details')}
+  el.classList.add('flash');setTimeout(function(){el.scrollIntoView({block:'center'})},30);setTimeout(function(){el.classList.remove('flash')},2600);break}}}
+jump();window.addEventListener('hashchange',function(){var b=$('.tabs button[data-t="'+location.hash.slice(1)+'"]');if(b)b.click();jump()});
+// 실시간 현재가(네이버 JSONP)
+var L=document.querySelectorAll('[data-live]');if(!L.length)return;
+var codes=[],seen={};Array.prototype.forEach.call(L,function(e){var c=e.dataset.live;if(!seen[c]){seen[c]=1;codes.push(c)}});
+function kst(ms){return new Date((ms||Date.now())+9*3600e3)}
+function p2(n){return (n<10?'0':'')+n}
+function state(){var k=kst(),d=k.getUTCDay(),m=k.getUTCHours()*60+k.getUTCMinutes();if(d===0||d===6)return 'closed';if(m>=540&&m<930)return 'open';if(m>=930&&m<1200)return 'after';return 'closed'}
+function lastDay(){var k=kst(),d=k.getUTCDay(),m=k.getUTCHours()*60+k.getUTCMinutes();var back=(d===0)?2:(d===6)?1:(m<540?(d===1?3:1):0);var t=new Date(k.getTime()-back*864e5);return p2(t.getUTCMonth()+1)+'/'+p2(t.getUTCDate())}
+function fmt(n){return Math.round(n).toLocaleString('en-US')}
+function pct(tp,px){var v=Math.round((tp/px-1)*100);return (v>=0?'+':'')+v+'%'}
+function apply(map,t){var st=state(),k=kst(t),when=st==='open'?'실시간 '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+':'+p2(k.getUTCSeconds()):
+  st==='after'?'시간외 '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+':'+p2(k.getUTCSeconds())+' (NXT 포함)':'종가 '+lastDay()+' 15:30';
+ Array.prototype.forEach.call(L,function(e){var px=map[e.dataset.live];if(!px)return;var f=e.dataset.f;
+  if(f==='px')e.textContent=fmt(px);else if(f==='when')e.textContent=when;else if(f==='mcap')e.textContent='시가총액 '+fmt(px*(+e.dataset.sh)/1e8)+'억원';
+  else if(f==='up'){var tp=+e.dataset.tp;e.textContent=pct(tp,px);e.classList.toggle('up',tp>=px);e.classList.toggle('dn',tp<px)}
+  else if(f==='ups'){e.textContent=e.dataset.tp.split(',').map(function(tp){return pct(+tp,px)}).join(e.dataset.sep||' · ')}})}
+var cbn='__cnpx'+Date.now();
+function poll(){var s=document.createElement('script'),done=false;window[cbn]=function(j){done=true;try{var m={};j.result.areas[0].datas.forEach(function(d){if(d.nv>0)m[d.cd]=d.nv});apply(m,j.result.time)}catch(e){}};
+ s.src="https://polling.finance.naver.com/api/realtime?query=SERVICE_ITEM:"+codes.join(',')+'&_callback='+cbn;s.onload=s.onerror=function(){s.remove()};document.head.appendChild(s)}
+poll();setInterval(function(){if(state()==='open'&&!document.hidden)poll()},30000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&state()!=='closed')poll()});
+})();
+
+(function(){var T=document.getElementById('revt');if(!T)return;var tb=T.tBodies[0],rows=[].slice.call(tb.rows);
+var sel=document.getElementById('fsec'),dir=document.getElementById('fdir'),q=document.getElementById('fq'),cnt=document.getElementById('fcnt');
+function apply(){var s=sel.value,d=dir.value,w=q.value.trim().toLowerCase(),n=0;
+ rows.forEach(function(r){var ok=(!s||r.dataset.sec===s)&&(!d||r.dataset.dir===d)&&(!w||r.dataset.k.indexOf(w)>=0);r.style.display=ok?'':'none';if(ok)n++});cnt.textContent=n+'곳 표시'}
+sel.onchange=apply;dir.onchange=apply;q.oninput=apply;
+var hs=T.tHead.rows[0].cells;
+[].forEach.call(hs,function(th,i){if(!th.dataset.s)return;th.title='누르면 이 칸 순서로 정렬(다시 누르면 반대)';th.onclick=function(){var asc=th.classList.contains('sd');
+ [].forEach.call(hs,function(x){x.classList.remove('sa','sd')});th.classList.add(asc?'sa':'sd');var t=th.dataset.s;
+ rows.sort(function(a,b){var x=a.cells[i].dataset.v||'',y=b.cells[i].dataset.v||'';if(t==='t')return asc?x.localeCompare(y,'ko'):y.localeCompare(x,'ko');
+  x=x===''?NaN:+x;y=y===''?NaN:+y;if(isNaN(x)&&isNaN(y))return 0;if(isNaN(x))return 1;if(isNaN(y))return -1;return asc?x-y:y-x});
+ rows.forEach(function(r){tb.appendChild(r)})}});
+apply()})();
+</script></body></html>
