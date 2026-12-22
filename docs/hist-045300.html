@@ -85,6 +85,7 @@ abbr{text-decoration:underline dotted;cursor:help}
  h2{font-size:19px;margin:34px 0 10px}.box{padding:6px 14px 10px}.box>ul{padding-left:16px}
  .verdict .row{grid-template-columns:1fr}table{font-size:13.5px;display:block;overflow-x:auto}th,td{padding:7px 8px}td:first-child{min-width:7em}}
 
+.pxs{white-space:nowrap;font-size:12px}.pxs.up,.kpi .s.opx.up{color:var(--pos)}.pxs.dn,.kpi .s.opx.dn{color:var(--neg)}
 :root{--panel:#fff}
 .topbar{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:-14px 0 14px}
 .topbar .sbtn{display:flex;align-items:center;gap:8px;width:280px;max-width:100%;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--mut);font:inherit;font-size:14px;cursor:pointer;text-align:left}
@@ -230,14 +231,19 @@ function state(){var k=kst(),d=k.getUTCDay(),m=k.getUTCHours()*60+k.getUTCMinute
 function lastDay(){var k=kst(),d=k.getUTCDay(),m=k.getUTCHours()*60+k.getUTCMinutes();var back=(d===0)?2:(d===6)?1:(m<540?(d===1?3:1):0);var t=new Date(k.getTime()-back*864e5);return p2(t.getUTCMonth()+1)+'/'+p2(t.getUTCDate())}
 function fmt(n){return Math.round(n).toLocaleString('en-US')}
 function pct(tp,px){var v=Math.round((tp/px-1)*100);return (v>=0?'+':'')+v+'%'}
-function apply(map,t){var st=state(),k=kst(t),when=st==='open'?'실시간 '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+':'+p2(k.getUTCSeconds()):
-  st==='after'?'시간외 '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+':'+p2(k.getUTCSeconds())+' (NXT 포함)':'종가 '+lastDay()+' 15:30';
- Array.prototype.forEach.call(L,function(e){var px=map[e.dataset.live];if(!px)return;var f=e.dataset.f;
-  if(f==='px')e.textContent=fmt(px);else if(f==='when')e.textContent=when;else if(f==='mcap')e.textContent='시가총액 '+fmt(px*(+e.dataset.sh)/1e8)+'억원';
+// 기준 시각·시초가 대비(2026-12-22 사용자): nv=정규장 가격이라 장 마감 뒤엔 «종가 15:30». 날짜는 네이버 마지막 거래일(공휴일 대응), 없으면 lastDay()
+function whenOf(q,k){var m=kst().getUTCHours()*60+kst().getUTCMinutes();if(state()==='open'&&q.ms==='OPEN')return p2(k.getUTCMonth()+1)+'/'+p2(k.getUTCDate())+' '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+' 장중';
+ var o=q.nxt,dt=(o&&m>=540)?/^\d{4}-(\d\d)-(\d\d)T/.exec(o.localTradedAt||''):null;return (dt?dt[1]+'/'+dt[2]:lastDay())+' 15:30 종가'}
+function opct(q){var v=(q.px/q.ov-1)*100,t=Math.abs(v).toFixed(1);return t==='0.0'?'0.0%':(v>0?'+':'-')+t+'%'}
+function apply(map,t){var k=kst(t);
+ Array.prototype.forEach.call(L,function(e){var q=map[e.dataset.live];if(!q)return;var px=q.px,when=whenOf(q,k),f=e.dataset.f;
+  if(f==='px')e.textContent=fmt(px);else if(f==='when')e.textContent=when+' 기준';
+  else if(f==='open'){if(!(q.ov>0)){e.textContent='시초가 없음';e.classList.remove('up','dn');return}e.textContent='시초가 대비 '+opct(q);e.title='시초가 '+fmt(q.ov)+'원';e.classList.toggle('up',px>q.ov);e.classList.toggle('dn',px<q.ov)}
+  else if(f==='mcap')e.textContent='시가총액 '+fmt(px*(+e.dataset.sh)/1e8)+'억원';
   else if(f==='up'){var tp=+e.dataset.tp;e.textContent=pct(tp,px);e.classList.toggle('up',tp>=px);e.classList.toggle('dn',tp<px)}
   else if(f==='ups'){e.textContent=e.dataset.tp.split(',').map(function(tp){return pct(+tp,px)}).join(e.dataset.sep||' · ')}})}
 var cbn='__cnpx'+Date.now();
-function poll(){var s=document.createElement('script'),done=false;window[cbn]=function(j){done=true;try{var m={};j.result.areas[0].datas.forEach(function(d){if(d.nv>0)m[d.cd]=d.nv});apply(m,j.result.time)}catch(e){}};
+function poll(){var s=document.createElement('script'),done=false;window[cbn]=function(j){done=true;try{var m={};j.result.areas[0].datas.forEach(function(d){if(d.nv>0)m[d.cd]={px:d.nv,ov:d.ov,ms:d.ms,nxt:d.nxtOverMarketPriceInfo}});apply(m,j.result.time)}catch(e){}};
  s.src="https://polling.finance.naver.com/api/realtime?query=SERVICE_ITEM:"+codes.join(',')+'&_callback='+cbn;s.onload=s.onerror=function(){s.remove()};document.head.appendChild(s)}
 poll();setInterval(function(){if(state()==='open'&&!document.hidden)poll()},30000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden&&state()!=='closed')poll()});
